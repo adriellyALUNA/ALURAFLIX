@@ -1,0 +1,60 @@
+body {
+    color: white;
+    background: black;
+    margin: 0px;
+    font-family: "Crimson Text", serif;
+}
+
+header {
+    border-bottom: solid 8px rgb(92, 154, 196);
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(39, 86, 216);
+    font-family: "Marcellus", serif;
+}
+
+section {
+    background: rgb(54, 101, 230);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+ .chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 27px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 35px;
+    margin-top: 30px;
+}
+
+.categoria-videos img {
+    opacity: 1.0;
+    height: 200px;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid rgba(0, 109, 128, 0);
+}
+
+.categoria h2 {
+    color: rgb(255, 255, 255);
+}
